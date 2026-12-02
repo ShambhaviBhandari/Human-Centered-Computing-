@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sensory Friendly</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <header class="header"><div class="brand"><span class="leaf" aria-hidden="true">🌿</span><h1>Sensory Friendly</h1></div></header>
+    <section class="comfort" aria-labelledby="comfort-title">
+      <h2 id="comfort-title">One-Click Comfort Mode</h2>
+      <button id="comfortButton" class="comfort-button" type="button" aria-pressed="false"><span class="power" aria-hidden="true">⏻</span><span id="comfortLabel">Enable<br>Comfort Mode</span></button>
+      <p>Automatically reduces motion, softens colors, and simplifies the page.</p>
+    </section>
+    <div class="divider"><span>OR CUSTOMIZE</span></div>
+    <section class="custom" aria-label="Customize your browsing experience">
+      <div class="row"><label for="motion">Reduce Motion</label><input id="motion" class="switch" type="checkbox"></div>
+      <div class="slider-block"><div class="slider-head"><label for="saturation">Color Saturation</label><output id="saturationValue" for="saturation">100%</output></div><div class="slider-wrap"><input id="saturation" type="range" min="0" max="150" step="5" value="100"><span class="hundred-mark" aria-hidden="true"></span></div></div>
+      <div class="slider-block"><div class="slider-head"><label for="brightness">Brightness</label><output id="brightnessValue" for="brightness">100%</output></div><div class="slider-wrap"><input id="brightness" type="range" min="50" max="150" step="5" value="100"><span class="hundred-mark" aria-hidden="true"></span></div></div>
+      <div class="slider-block"><div class="slider-head"><label for="fontSize">Font Size</label><output id="fontSizeValue" for="fontSize">100%</output></div><div class="slider-wrap"><input id="fontSize" type="range" min="80" max="160" step="5" value="100"><span class="hundred-mark" aria-hidden="true"></span></div></div>
+      <div class="row"><label for="clutter">Reduce Visual Clutter</label><input id="clutter" class="switch" type="checkbox"></div>
+      <button id="reset" class="reset" type="button"><span aria-hidden="true">↻</span> Reset Settings</button>
+    </section>
+    <p class="footnote" id="status" role="status" aria-live="polite">Settings apply to regular websites.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

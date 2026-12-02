@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Sensory Friendly",
+  "version": "1.0.0",
+  "description": "One-click comfort mode and customizable sensory-friendly browsing.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "Sensory Friendly",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
